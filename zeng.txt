@@ -84,7 +84,9 @@ bash <(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.
 
 
 
-https://github.com/yonggekkk/argosbx
+curl -fsSL https://raw.githubusercontent.com/sindricn/s-hy2/main/quick-install.sh | sudo bash
+
+sudo s-hy2
 
 
 
@@ -160,5 +162,9 @@ Multi-Calculator：https://github.com/YangDai2003/Multi-Calculator-Android/relea
 V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
+
+HongGuo：https://github.com/yangbin1322/hongguo-player/releases
+
+https://github.com/Sxuan-Coder/open-apex-drama/releases
 
 
