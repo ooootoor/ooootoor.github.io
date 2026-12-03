@@ -66,13 +66,7 @@ Windows+Shift+S    Win+R→shell:startup    powershell：irm https://get.activat
 
 MAC：Finder    Shift + Command + 3    Shift + Command + 4    Command + Shift + G    /Library/LaunchDaemons    /Library/LaunchAgents   /Users/mac/fsdownload/    ifconfig    curl icanhazip.com    defaults write com.apple.dock ResetLaunchPad -bool true; killall Dock
 
-https://lbapi9.com/api.php/provide/vod/
 
-https://91md.me/api.php/provide/vod/
-
-http://madouse.la/api.php/provide/vod/
-
-https://api.changzhang.tv/api.php/provide/vod/
 
 https://www.yszzq.com/ziyuan/api
 
@@ -129,8 +123,6 @@ cd web && docker compose down --rmi all
 SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-api/main/sourcesv3.json
 
 TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
-
-AVNC：https://github.com/gujjwal00/avnc/releases
 
 Bibili TV：https://github.com/chinasoul/BT/releases
 
