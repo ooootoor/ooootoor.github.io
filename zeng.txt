@@ -68,6 +68,8 @@ MAC：Finder    Shift + Command + 3    Shift + Command + 4    Command + Shift + 
 
 
 
+https://github.com/hq450/fancyss_history_package
+
 https://www.yszzq.com/ziyuan/api
 
 https://yfamilys.com
