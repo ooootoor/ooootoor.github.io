@@ -5,7 +5,7 @@ const HTML_TEMPLATE = `
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>皮皮虾</title>
-    <link rel="icon" type="image/jpeg" href="https://haoss.eu.org/ppx.jpg" />
+    <link rel="icon" type="image/jpeg" href="https://shehh.eu.org/ppx.jpg" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/flv.js@1.6.2/dist/flv.min.js"></script>
