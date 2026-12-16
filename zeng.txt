@@ -141,8 +141,6 @@ TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/he
 
 TVboxOSC：https://github.com/j4Uq/TVBoxOSC/releases
 
-GenTV：https://github.com/Elaine-Lynn/GenTV
-
 TV：https://github.com/qfw66/xiugou-tv/releases
 
 BibiliTV：https://github.com/chinasoul/BT/releases
@@ -170,8 +168,6 @@ V2rayN：https://github.com/2dust/v2rayN/releases
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 Nagram：https://github.com/NextAlone/Nagram/releases
-
-NewPipe：https://github.com/TeamNewPipe/NewPipe/releases
 
 
 
