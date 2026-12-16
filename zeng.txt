@@ -139,6 +139,10 @@ SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-a
 
 TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
 
+TVboxOSC：https://github.com/j4Uq/TVBoxOSC/releases
+
+GenTV：https://github.com/Elaine-Lynn/GenTV
+
 TV：https://github.com/qfw66/xiugou-tv/releases
 
 BibiliTV：https://github.com/chinasoul/BT/releases
@@ -166,5 +170,14 @@ V2rayN：https://github.com/2dust/v2rayN/releases
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 Nagram：https://github.com/NextAlone/Nagram/releases
+
+NewPipe：https://github.com/TeamNewPipe/NewPipe/releases
+
+
+
+hysteria2://ca4d369741a271753dc36acf28669409@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=aa6692d2a4555e0df3d53d2ca0d4f414f763038c4d0f30c1790c60ae19a4c800#US
+
+vless://ba11b59e-b78c-4c9f-b7bd-5dd1e0e0956d@[2602:f3f2:73:4dd8:bab4:829d:abbd:21d3]:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=2Zk2wxk0FOcX0DAmKJRwvQhu2Vf35OeXmuR5rxyRziQ&sid=76f0f59d&type=tcp#TW
+
 
 
